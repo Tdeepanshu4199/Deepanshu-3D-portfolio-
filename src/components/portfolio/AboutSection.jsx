@@ -20,9 +20,11 @@ export default function AboutSection() {
         <div className="grid md:grid-cols-2 gap-10 items-start">
           <GlassCard className="p-8">
             <p className="text-[#6B4F3B]/80 dark:text-[#E6D7C3]/80 leading-relaxed text-base">
-              Deepanshu Tripathi is a Computer Science undergraduate focused on backend engineering,
-              scalable system design, and AI-driven applications. He builds full-stack platforms with
-              secure authentication, modular APIs, and robust database architecture.
+              I am a Computer Science undergraduate with a strong interest in backend development 
+              and building scalable web applications.
+
+              I have experience working with Node.js, Express, and MongoDB to design secure APIs, 
+              implement authentication systems, and build real-world projects from scratch.
             </p>
             <div className="mt-6 flex gap-6 text-sm text-[#8B6B4F]/60 dark:text-[#E6D7C3]/50">
               <div>
